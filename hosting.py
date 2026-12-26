@@ -724,20 +724,20 @@ async def admin_home_callback(update, context):
 
     if __name__ == '__main__':
 
-application = (
+    application = (
 
-Application.builder()
+    Application.builder()
 
-.token(BOT_TOKEN)
+    .token(BOT_TOKEN)
 
-.build()
+    .build()
 
-)
+    )
 
-application.add_handler(
+    application.add_handler(
 
-CommandHandler("start", start)
+    CommandHandler("start", start)
 
-)
+    )
 
-application.run_polling()
+    application.run_polling()
