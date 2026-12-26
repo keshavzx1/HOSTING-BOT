@@ -728,7 +728,7 @@ if __name__ == '__main__':
   )    CommandHandler(
         "start", start
     )
-)
+
 
   application.run_polling()
     
