@@ -725,6 +725,10 @@ async def admin_home_callback(update, context):
 if __name__ == '__main__':
   application = (
       Application.builder().token(BOT_TOKEN).build()
-  )
+  )    CommandHandler(
+        "start", start
+    )
+)
+
   application.run_polling()
     
