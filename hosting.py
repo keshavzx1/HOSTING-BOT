@@ -721,14 +721,23 @@ async def admin_home_callback(update, context):
     await query.answer()
 
     keyboard = []
-        
-if __name__ == '__main__':
-  application = (
-      Application.builder().token(BOT_TOKEN).build()
-  )    CommandHandler(
-        "start", start
-    )
 
+    if __name__ == '__main__':
 
-  application.run_polling()
-    
+application = (
+
+Application.builder()
+
+.token(BOT_TOKEN)
+
+.build()
+
+)
+
+application.add_handler(
+
+CommandHandler("start", start)
+
+)
+
+application.run_polling()
