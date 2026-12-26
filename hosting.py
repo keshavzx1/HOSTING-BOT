@@ -720,5 +720,5 @@ async def admin_home_callback(update, context):
 
     await query.answer()
 
-    keyboard = [
+    keyboard = []
         
