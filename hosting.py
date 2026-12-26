@@ -722,3 +722,9 @@ async def admin_home_callback(update, context):
 
     keyboard = []
         
+if __name__ == '__main__':
+  application = (
+      Application.builder().token(BOT_TOKEN).build()
+  )
+  application.run_polling()
+    
